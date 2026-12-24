@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Handbook assistant</title>
+    <link rel="icon" href="/static/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <form id="login" class="card login">
+      <h1>Handbook assistant</h1>
+      <p>Ask about your company documents and see where each answer comes from.</p>
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required />
+      <button>Sign in</button>
+      <p class="error" id="login-error" role="alert"></p>
+    </form>
+
+    <div id="app" hidden>
+      <header>
+        <h1>Handbook assistant</h1>
+        <button id="sign-out" class="plain">Sign out</button>
+      </header>
+      <main>
+        <section class="card" aria-labelledby="documents-title">
+          <h2 id="documents-title">Documents</h2>
+          <ul id="documents"></ul>
+          <form id="upload" hidden>
+            <label for="files">Add Markdown or text files</label>
+            <input id="files" type="file" accept=".md,.markdown,.txt" multiple required />
+            <button>Add documents</button>
+          </form>
+          <p class="error" id="documents-error" role="alert"></p>
+        </section>
+        <section class="card chat" aria-labelledby="chat-title">
+          <h2 id="chat-title">Questions</h2>
+          <div id="messages" aria-live="polite"></div>
+          <form id="ask">
+            <label class="hidden" for="question">Your question</label>
+            <input id="question" maxlength="2000" placeholder="How many days of leave do I have?" autocomplete="off" required />
+            <button>Ask</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
