@@ -1,1 +1,1 @@
-"""LangChain Advanced RAG application package."""
+"""Ask questions about company documents."""

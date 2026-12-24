@@ -1,21 +1,27 @@
-# 星河科技员工手册
+# Employee handbook of Northwind Studio
 
-## 年假政策
+This company does not exist. The text is only for trying the app.
 
-正式员工工作满一年后，每个自然年度享有 10 天带薪年假。工作未满一年的员工，年假按照当年实际在职月份折算。年假需要至少提前 3 个工作日在系统中提交申请，并由直属主管审批。
+## Annual leave
 
-## 病假政策
+After one full year you have 24 days of paid annual leave each year. In your first year you get two days for each month worked. Ask for leave at least five working days before it starts.
 
-员工每年享有 6 天带薪病假。连续请病假超过 2 个工作日时，需要提交正规医疗机构出具的诊断或休假证明。员工应先在考勤系统发起病假申请，再将证明交给 HR 备案。
+## Sick leave
 
-## 试用期与绩效
+You have ten days of paid sick leave each year. When you are ill for more than three days in a row, send a doctor's note to the people team.
 
-新员工试用期通常为 3 个月。直属主管会在入职第 30 天和第 75 天进行两次沟通，并从目标完成度、岗位能力和团队协作三个方面评估试用期表现。
+## Trial period
 
-## 入职流程
+The trial period is three months. Your manager talks with you after 30 days and again after 75 days about goals, skills and teamwork.
 
-新员工应在入职当天完成身份资料核验、劳动合同签署、信息安全培训和办公设备领取。HR 会在入职前一个工作日发送办理清单。
+## Working from home
 
-## 离职与交接
+You can work from home on up to three days a week. Wednesday is office day for everybody.
 
-正式员工主动离职应至少提前 30 天提交书面申请。离职前需要完成工作、资产、账号和费用交接，并由直属主管、IT、财务和 HR 依次确认。
+## Equipment
+
+You get a laptop on your first day. Report a lost laptop to security within one hour, also at night.
+
+## Leaving the company
+
+Tell your manager in writing at least 30 days before your last day. Give back your laptop and your key card on the last day.

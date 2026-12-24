@@ -1,0 +1,44 @@
+[project]
+name = "handbook-assistant"
+version = "2.0.0"
+description = "Ask questions about your company documents and see where each answer comes from."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "python-multipart>=0.0.20,<1",
+    "pydantic-settings>=2.6,<3",
+    "langchain-core>=1.2,<2",
+    "httpx>=0.28,<1",
+    "langchain-text-splitters>=1.0,<2",
+    "numpy>=2.0,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<10", "ruff>=0.9", "mypy>=1.14"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "demo"]
+package-data = { app = ["static/*"] }
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+strict = true
+files = ["app", "demo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
